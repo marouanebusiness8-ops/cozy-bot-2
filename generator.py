@@ -259,7 +259,7 @@ def main():
     hours = max(1, round((VIDEO_DURATION_MINUTES if not TEST_MODE else 180) / 60))
 
     if use_stock:
-        title = f"{name} 4K | Calm Piano Music for Deep Sleep, Study & Relaxation ({hours} Hours)"
+        title = f"{name} 4K | Crackling Fireplace & Gentle Rain for Deep Sleep, Study & Relaxation ({hours} Hours)"
         credits = "Footage: free stock video (Pexels/Pixabay license). Music: Freesound (Creative Commons)."
     else:
         title = f"{name} 4K | {ambiance} & Calm Piano for Deep Sleep ({hours} Hours)"

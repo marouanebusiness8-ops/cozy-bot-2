@@ -28,10 +28,9 @@ MIN_CLIP, MAX_CLIP = 8, 16
 
 # Chaque theme : nom affiche dans le titre, requetes de recherche, hashtag
 THEMES = [
-    ("Pink Aesthetic Luxury Fireplace", ["pink cozy room fireplace", "aesthetic luxury living room fireplace", "cozy pastel bedroom rain"], "fireplace"),
-    ("Girly Cozy Rainy Apartment", ["pink bedroom rain window", "luxury aesthetic apartment night", "cozy pink room candles"], "rain"),
-    ("Blush Autumn Fireplace Lounge", ["autumn cozy fireplace room", "aesthetic warm living room fire", "luxury cozy bedroom fireplace"], "fireplace"),
-    ("Rose Gold Candlelight Sanctuary", ["pink aesthetic candles cozy", "luxury bedroom warm lights night", "cozy romantic fireplace room"], "candle"),
+    ("Pink Aesthetic Fireplace Room", ["pink fireplace", "aesthetic fireplace", "cozy fireplace night"], "fireplace"),
+    ("Blush Luxury Candlelight Room", ["pink candles aesthetic", "romantic fireplace night", "cozy bedroom candles"], "candle"),
+    ("Autumn Rainy Fireplace Lounge", ["fireplace rain window", "cozy living room fireplace", "warm fireplace night"], "fireplace"),
 ]
 
 def enabled():

@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1701 >> stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(Script youtube_uploader.py \(Kiro Ambience Publisher\)) Tj T*
+() Tj T*
+(#!/usr/bin/env python3) Tj T*
+("""YouTube uploader for Cozy Room Ambience.""") Tj T*
+() Tj T*
+(import argparse) Tj T*
+(import json) Tj T*
+(import os) Tj T*
+(import sys) Tj T*
+(import time) Tj T*
+() Tj T*
+(from dotenv import load_dotenv) Tj T*
+(import google.auth.transport.requests) Tj T*
+(import google_auth_oauthlib.flow) Tj T*
+(from googleapiclient.discovery import build) Tj T*
+(from googleapiclient.http import MediaFileUpload) Tj T*
+() Tj T*
+(load_dotenv\(\)) Tj T*
+() Tj T*
+(CLIENT_SECRETS = "client_secrets.json") Tj T*
+(TOKEN_FILE = "token.json") Tj T*
+(METADATA_FILE = "last_metadata.json") Tj T*
+(HISTORY_FILE = "history.json") Tj T*
+(YOUTUBE_SCOPE = ["https://www.googleapis.com/auth/youtube.upload"]) Tj T*
+(DEFAULT_PRIVACY_STATUS = os.environ.get\("PRIVACY_STATUS", "public"\)) Tj T*
+(CATEGORY_ID = "10") Tj T*
+() Tj T*
+() Tj T*
+(def get_authenticated_service\(auth_only=False\):) Tj T*
+(    from google.oauth2.credentials import Credentials) Tj T*
+() Tj T*
+(    creds = None) Tj T*
+() Tj T*
+(    if os.path.exists\(TOKEN_FILE\):) Tj T*
+(        creds = Credentials.from_authorized_user_file\(TOKEN_FILE, YOUTUBE_SCOPE\)) Tj T*
+() Tj T*
+(    if not creds or not creds.valid:) Tj T*
+(        if creds and creds.expired and creds.refresh_token:) Tj T*
+(            creds.refresh\(google.auth.transport.requests.Request\(\)\)) Tj T*
+(        else:) Tj T*
+(            flow = google_auth_oauthlib.flow.InstalledAppFlow.from_client_secrets_fil) Tj T*
+(                CLIENT_SECRETS, YOUTUBE_SCOPE) Tj T*
+(            \)) Tj T*
+(            creds = flow.run_local_server\(port=0\)) Tj T*
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001994 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2064
+%%EOF

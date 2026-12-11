@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.mp4
+ambient.mp3
+bot.log
+
+# --- secrets (ne jamais committer) ---
+.env
+token.json
+client_secrets.json
+config.yaml
+
+# --- lourds / generes ---
+node_modules/
+remotion-scene/node_modules/
+*.mp3
+*.mp4
+loop_clip.mp4
+thumbnail.jpg
+
+# --- videos stock telechargees (Pexels/Pixabay) ---
+stock_clips/
